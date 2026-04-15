@@ -1,0 +1,9 @@
+.nav-bar-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.nav-category-items {
+  list-style-type: none;
+}

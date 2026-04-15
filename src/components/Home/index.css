@@ -1,0 +1,20 @@
+.box-container {
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+  margin: 15px;
+  padding: 20px;
+  border-radius: 10px;
+  width: 70%;
+  height: 500px;
+  overflow: auto;
+}
+.voying-container {
+  display: flex;
+  flex-direction: row;
+}
+.voting-count {
+  padding-left: 20px;
+}
+.cover_image {
+  height: 200px;
+  width: 600px;
+}
